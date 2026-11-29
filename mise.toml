@@ -10,7 +10,7 @@ betterleaks = "1.10.1"
 cocogitto = "7.0.0"
 jactionlint = "2.6.0"
 zizmor = "1.32.0"
-npm = "11.21.2"
+npm = "11.21.3"
 node = "22.23.5"
 
 [shell_alias]
